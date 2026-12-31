@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dfc8b4c377882c149815e853d2a18313, type: 3}
+  m_Name: Phase13GiftStyles
+  m_EditorClassIdentifier: SomeoneSanta.WrappingLine::SomeoneSanta.Phase13.Phase13GiftStyleSet
+  styles:
+  - displayName: Classic Red & Gold
+    paperMaterial: {fileID: 2100000, guid: 71193e58253d0444bb0b5698ffdd3dea, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: 43f443ef3bb50a74483ab8210a4576d6, type: 2}
+    ribbonTint: {r: 1, g: 1, b: 1, a: 0}
+    ribbonMetallic: -1
+    bowMaterial: {fileID: 2100000, guid: f0a5dfde89afffb4ab153645bf5b87d9, type: 2}
+    bowTint: {r: 1, g: 1, b: 1, a: 0}
+    bowMetallic: -1
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 1, g: 0.82, b: 0.42, a: 1}
+  - displayName: Evergreen & Holly
+    paperMaterial: {fileID: 2100000, guid: 566ac9e536db1ff45b43940127595195, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: f38cd750d2335c54c954bc0c6ffaacbc, type: 2}
+    ribbonTint: {r: 1, g: 1, b: 1, a: 0}
+    ribbonMetallic: -1
+    bowMaterial: {fileID: 2100000, guid: 90e842f614e08cc4485fa17faf57d458, type: 2}
+    bowTint: {r: 1, g: 1, b: 1, a: 0}
+    bowMetallic: -1
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 0.95, g: 0.35, b: 0.3, a: 1}
+  - displayName: Royal Blue & Silver
+    paperMaterial: {fileID: 2100000, guid: 32340593468539540b462c7ff6bd8e07, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: fbd9c4e474914f94185b0c347ae3eb14, type: 2}
+    ribbonTint: {r: 0.8, g: 0.83, b: 0.9, a: 1}
+    ribbonMetallic: 0.5
+    bowMaterial: {fileID: 2100000, guid: f0a5dfde89afffb4ab153645bf5b87d9, type: 2}
+    bowTint: {r: 0.82, g: 0.85, b: 0.92, a: 1}
+    bowMetallic: 0.5
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 0.55, g: 0.7, b: 1, a: 1}
+  - displayName: Golden & Crimson
+    paperMaterial: {fileID: 2100000, guid: fb79f19db9333c44795cb1dfbb4fb052, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: f38cd750d2335c54c954bc0c6ffaacbc, type: 2}
+    ribbonTint: {r: 1, g: 1, b: 1, a: 0}
+    ribbonMetallic: -1
+    bowMaterial: {fileID: 2100000, guid: 90e842f614e08cc4485fa17faf57d458, type: 2}
+    bowTint: {r: 1, g: 1, b: 1, a: 0}
+    bowMetallic: -1
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 1, g: 0.8, b: 0.35, a: 1}
+  - displayName: Snow White & Pine
+    paperMaterial: {fileID: 2100000, guid: 1dbfc6a2729c99b40b61047ae90efdb2, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: 158826f518475234da4addb145e2de1e, type: 2}
+    ribbonTint: {r: 1, g: 1, b: 1, a: 0}
+    ribbonMetallic: -1
+    bowMaterial: {fileID: 2100000, guid: f0a5dfde89afffb4ab153645bf5b87d9, type: 2}
+    bowTint: {r: 0.12, g: 0.45, b: 0.25, a: 1}
+    bowMetallic: 0.15
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 0.85, g: 0.95, b: 0.85, a: 1}
+  - displayName: Red & Evergreen
+    paperMaterial: {fileID: 2100000, guid: 71193e58253d0444bb0b5698ffdd3dea, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: 158826f518475234da4addb145e2de1e, type: 2}
+    ribbonTint: {r: 1, g: 1, b: 1, a: 0}
+    ribbonMetallic: -1
+    bowMaterial: {fileID: 2100000, guid: 90e842f614e08cc4485fa17faf57d458, type: 2}
+    bowTint: {r: 1, g: 1, b: 1, a: 0}
+    bowMetallic: -1
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 0.9, g: 0.3, b: 0.3, a: 1}
+  - displayName: Blue & Crimson
+    paperMaterial: {fileID: 2100000, guid: 32340593468539540b462c7ff6bd8e07, type: 2}
+    ribbonMaterial: {fileID: 2100000, guid: f38cd750d2335c54c954bc0c6ffaacbc, type: 2}
+    ribbonTint: {r: 1, g: 1, b: 1, a: 0}
+    ribbonMetallic: -1
+    bowMaterial: {fileID: 2100000, guid: 90e842f614e08cc4485fa17faf57d458, type: 2}
+    bowTint: {r: 1, g: 1, b: 1, a: 0}
+    bowMetallic: -1
+    tagMaterial: {fileID: 2100000, guid: a8d4bd6d19ee3184eb2988aecead910f, type: 2}
+    accentColor: {r: 0.5, g: 0.65, b: 1, a: 1}

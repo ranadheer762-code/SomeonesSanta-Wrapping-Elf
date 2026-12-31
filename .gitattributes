@@ -1,0 +1,62 @@
+# Git attributes — Someone's Santa: The Wrapping Elf (public staging copy)
+
+# NOTE: Git LFS is installed on this machine but LFS tracking is NOT enabled here.
+# The largest file staged for the public repository is ~3 MiB (animation clips / main scene),
+# which is below the 10 MiB threshold at which LFS tracking becomes justified.
+# If large source assets (>= 10 MiB) are later restored or added, enable tracking with:
+#   git lfs install
+#   git lfs track "*.fbx" "*.glb" "*.blend" "*.wav" "*.mp3" "*.png" "*.jpg" "*.ttf"
+# and uncomment the filter=lfs lines below.
+
+# ============================================================
+# Text files — normalize line endings (LF)
+# ============================================================
+*.cs            text diff=csharp eol=lf
+*.cs.meta       text eol=lf
+*.unity         text eol=lf
+*.unity.meta    text eol=lf
+*.mat           text eol=lf
+*.mat.meta      text eol=lf
+*.anim          text eol=lf
+*.anim.meta     text eol=lf
+*.controller    text eol=lf
+*.controller.meta text eol=lf
+*.prefab        text eol=lf
+*.prefab.meta   text eol=lf
+*.asmdef        text eol=lf
+*.asmdef.meta   text eol=lf
+*.inputactions  text eol=lf
+*.inputactions.meta text eol=lf
+*.json          text eol=lf
+*.json.meta     text eol=lf
+*.txt           text eol=lf
+*.txt.meta      text eol=lf
+*.md            text eol=lf
+*.asset         text eol=lf
+*.asset.meta    text eol=lf
+*.wlt           text eol=lf
+*.wlt.meta      text eol=lf
+*.cginc         text eol=lf
+*.shader        text eol=lf
+*.shader.meta   text eol=lf
+
+# ============================================================
+# Binary source assets — mark binary (kept in Git; under 10 MiB)
+# ============================================================
+*.fbx           binary
+*.fbx.meta      binary
+*.ttf           binary
+*.ttf.meta      binary
+*.otf           binary
+*.otf.meta      binary
+*.wav           binary
+*.wav.meta      binary
+*.png           binary
+*.png.meta      binary
+*.jpg           binary
+*.jpg.meta      binary
+*.jpeg          binary
+*.tga           binary
+*.tga.meta      binary
+
+# End of file

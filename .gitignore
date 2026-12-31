@@ -1,0 +1,56 @@
+# Unity — generated / regenerable (never commit)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+
+# Unity package / cache artifacts
+*.dll
+*.exe
+*.pdb
+*.dylib
+*.so
+*.resS
+*.resources
+*.mdb
+*.pidb
+*.booproj
+*.fd
+*.upk
+*.unitypackage
+
+# IDE / editor tooling
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.csproj.*
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+*.log
+
+# Unity user settings (local editor state)
+UserSettings/
+
+# Build output
+*.apk
+*.aab
+
+# Local agent/tooling scripts (not part of the published game)
+AgentScripts/
+
+# Screenshots / runtime captures (regenerable QA output)
+Screenshots/
+
+# End of file
